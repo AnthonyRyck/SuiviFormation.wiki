@@ -1,14 +1,12 @@
-# Doc gestionnaire
-
-## Définition
+# Définition
 Le « gestionnaire » est un rôle dans l’application. Pour qu’un utilisateur devienne un gestionnaire, il faut qu’il soit inscrit dans l’application, et c’est l’administrateur qui lui donne le rôle de gestionnaire (voir la « doc administrateur »).
 
-## Menu
+# Menu
 ![Menu](https://i.ibb.co/7X6vz64/01-Menu.png)  
 En étant connecté avec un compte qui a le rôle de Gestionnaire, il y a une nouvelle ligne dans le menu : « Accès Gestionnaire ». En cliquant sur ce menu, il y a plusieurs onglets.  
 ![Page gestionnaire](https://i.ibb.co/G5bSqdy/02-menu.png)
 
-## Gestion des salles
+# Gestion des salles
 ![Menu Salle](https://i.ibb.co/h8cCmvt/03-Salle.png)
 Cliquer sur le bouton « AJOUTER UNE NOUVELLE SALLE »  
   
@@ -18,7 +16,7 @@ Remplir les champs.
 Il est possible de modifier certaines informations sur une salle. Il suffit de cliquer sur le dernier bouton de la ligne de la salle voulue.  
 ![Modification salle](https://i.ibb.co/p2rrVTV/05-salle.png)  
 
-## Gestion des formations
+# Gestion des formations
 ![Menu formation](https://i.ibb.co/jrb6Czs/06-Formation.png)  
 Cliquer sur « AJOUTER UNE FORMATION AU CATALOGUE »  
 ![Modal Formation](https://i.ibb.co/KXCcDcP/07-Formation.png)  
@@ -30,7 +28,7 @@ Note :
 ![Type de formation](https://i.ibb.co/myRknTm/08-Formation.png)  
 **Une formation n’est pas supprimable**.
 
-## Gestion des formateurs
+# Gestion des formateurs
 ![Menu Formateur](https://i.ibb.co/Pg8j3kY/09-Formateur.png)  
 Permet d'indiquer qui sont les formateurs et sur quelles formations.  
 ![ChoixFormations](https://i.ibb.co/hsKxYrD/10-Formateur.png)  
