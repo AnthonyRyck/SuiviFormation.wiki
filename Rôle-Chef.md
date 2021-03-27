@@ -1,5 +1,5 @@
 # Définition
-Le rôle de "chef" permet à cet utilisateur de visualiser les formations et compétences de son service. C'est l'administrateur qui lui attribut ce rôle.
+Le rôle de "chef" permet à cet utilisateur de visualiser les formations et compétences de son service. C'est l'administrateur qui lui attribue ce rôle.
 
 # Menu
 Le "chef" a accès au menu *Suivi Formation*.  
